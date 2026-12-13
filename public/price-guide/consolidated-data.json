@@ -1,7 +1,7 @@
 {
   "metadata": {
     "game": "Riftbound",
-    "generatedAt": "2026-12-12T08:00:37.422Z",
+    "generatedAt": "2026-12-13T06:12:49.936Z",
     "totalFiles": 16,
     "totalRecords": 2509,
     "sourceManifest": {
@@ -43,7 +43,7 @@
       "24943": "Riftbound x K/DA: Couture Collection",
       "24977": "Riftbound Bundles"
     },
-    "cardmarketMergedAt": "2026-12-12T08:00:37.941Z",
+    "cardmarketMergedAt": "2026-12-13T06:12:50.437Z",
     "cardmarketProductsUrl": "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_22.json",
     "cardmarketPricesUrl": "https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_22.json",
     "cardmarketMatchCount": 2205,
