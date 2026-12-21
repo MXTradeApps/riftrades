@@ -1,8 +1,13 @@
-productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName,extRarity,extNumber,extCardType,extDomain
-714486,Gift of the Rift Bundle,Gift of the Rift Bundle,https://tcgplayer-cdn.tcgplayer.com/product/714486_200w.jpg,89,24901,https://cpt.tcgcsv.com/LPK7,2026-12-04T05:10:14.92,1,90.0,113.24,286.85,101.85,,Normal,,,,
-737987,Body Rune (R04c),Body Rune R04c,https://tcgplayer-cdn.tcgplayer.com/product/737987_200w.jpg,89,24901,https://cpt.tcgcsv.com/McW7,2026-12-09T15:28:51.563,1,0.25,0.8,3.0,0.48,,Foil,Showcase,R04c,Rune,Body
-737988,Calm Rune (R02c),Calm Rune R02c,https://tcgplayer-cdn.tcgplayer.com/product/737988_200w.jpg,89,24901,https://cpt.tcgcsv.com/NcW7,2026-12-09T15:28:27.77,1,0.25,0.8,3.0,0.51,,Foil,Showcase,R02c,Rune,Calm
-737989,Fury Rune (R01c),Fury Rune R01c,https://tcgplayer-cdn.tcgplayer.com/product/737989_200w.jpg,89,24901,https://cpt.tcgcsv.com/PcW7,2026-12-09T15:28:16.923,1,0.25,0.8,3.0,0.49,,Foil,Showcase,R01c,Rune,Fury
-737990,Mind Rune (R03c),Mind Rune R03c,https://tcgplayer-cdn.tcgplayer.com/product/737990_200w.jpg,89,24901,https://cpt.tcgcsv.com/QcW7,2026-12-09T15:28:41.227,1,0.25,0.8,3.0,0.5,,Foil,Showcase,R03c,Rune,Mind
-737991,Chaos Rune (R05c),Chaos Rune R05c,https://tcgplayer-cdn.tcgplayer.com/product/737991_200w.jpg,89,24901,https://cpt.tcgcsv.com/RcW7,2026-12-09T15:29:01.393,1,0.25,0.81,3.0,0.48,,Foil,Showcase,R05c,Rune,Chaos
-737992,Order Rune (R06c),Order Rune R06c,https://tcgplayer-cdn.tcgplayer.com/product/737992_200w.jpg,89,24901,https://cpt.tcgcsv.com/ScW7,2026-12-09T15:29:12.3,1,0.25,0.8,3.0,0.53,,Foil,Showcase,R06c,Rune,Order
+productId,name,cleanName,imageUrl,categoryId,groupId,url,modifiedOn,imageCount,lowPrice,midPrice,highPrice,marketPrice,directLowPrice,subTypeName
+712806,Legacy - Booster Display,Legacy Booster Display,https://tcgplayer-cdn.tcgplayer.com/product/712806_200w.jpg,89,24832,https://cpt.tcgcsv.com/88K7,2026-08-21T19:07:20.783,0,128.64,141.6,349.99,141.26,,Normal
+712807,Legacy - Booster Pack,Legacy Booster Pack,https://tcgplayer-cdn.tcgplayer.com/product/712807_200w.jpg,89,24832,https://cpt.tcgcsv.com/98K7,2026-08-21T19:07:45.387,0,,,,,,
+712808,Legacy - Booster Display Case,Legacy Booster Display Case,https://tcgplayer-cdn.tcgplayer.com/product/712808_200w.jpg,89,24832,https://cpt.tcgcsv.com/b8K7,2026-08-31T12:49:15.887,0,814.0,838.69,1378.0,815.04,,Normal
+712809,Legacy - Pre-Rift Event Kit,Legacy Pre Rift Event Kit,https://tcgplayer-cdn.tcgplayer.com/product/712809_200w.jpg,89,24832,https://cpt.tcgcsv.com/c8K7,2026-08-21T19:19:41.32,0,,,,,,
+712810,Legacy - Pre-Rift Kit,Legacy Pre Rift Kit,https://tcgplayer-cdn.tcgplayer.com/product/712810_200w.jpg,89,24832,https://cpt.tcgcsv.com/d8K7,2026-08-21T19:22:00.697,0,69.91,69.91,69.93,69.96,,Normal
+712812,Legacy - Vault Bundle Case,Legacy Vault Bundle Case,https://tcgplayer-cdn.tcgplayer.com/product/712812_200w.jpg,89,24832,https://cpt.tcgcsv.com/g8K7,2026-08-21T19:28:29.77,0,798.33,798.43,799.99,,,Normal
+712813,Legacy - Vault Bundle,Legacy Vault Bundle,https://tcgplayer-cdn.tcgplayer.com/product/712813_200w.jpg,89,24832,https://cpt.tcgcsv.com/h8K7,2026-08-21T19:28:11.39,0,66.73,66.99,119.65,77.26,,Normal
+736008,Legacy - Champion Deck Display,Legacy Champion Deck Display,https://tcgplayer-cdn.tcgplayer.com/product/736008_200w.jpg,89,24832,https://cpt.tcgcsv.com/bqV7,2026-12-01T16:27:33.217,0,149.93,149.94,149.95,,,Normal
+736053,Legacy - Champion Deck (Tryndamere),Legacy Champion Deck Tryndamere,https://tcgplayer-cdn.tcgplayer.com/product/736053_200w.jpg,89,24832,https://cpt.tcgcsv.com/5rV7,2026-12-01T18:07:55.13,0,39.64,39.66,39.93,,,Normal
+736054,Legacy - Champion Deck (Ashe),Legacy Champion Deck Ashe,https://tcgplayer-cdn.tcgplayer.com/product/736054_200w.jpg,89,24832,https://cpt.tcgcsv.com/6rV7,2026-12-01T18:05:40.283,0,39.7,39.72,39.95,39.83,,Normal
+736055,Legacy - Champion Deck (Garen),Legacy Champion Deck Garen,https://tcgplayer-cdn.tcgplayer.com/product/736055_200w.jpg,89,24832,https://cpt.tcgcsv.com/7rV7,2026-12-01T18:05:58.057,0,39.63,39.65,39.91,,,Normal
+736056,Legacy - Champion Deck (Lux),Legacy Champion Deck Lux,https://tcgplayer-cdn.tcgplayer.com/product/736056_200w.jpg,89,24832,https://cpt.tcgcsv.com/8rV7,2026-12-01T18:06:12.317,0,39.69,39.85,39.91,39.7,,Normal
